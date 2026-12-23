@@ -1,0 +1,20 @@
+{
+  "name": "soft-techniques",
+  "interface": {
+    "displayName": "Soft Techniques"
+  },
+  "plugins": [
+    {
+      "name": "seo-article-writer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/seo-article-writer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

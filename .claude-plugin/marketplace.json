@@ -1,0 +1,14 @@
+{
+  "name": "soft-techniques",
+  "description": "Skills from Soft Techniques.",
+  "owner": {
+    "name": "Soft Techniques"
+  },
+  "plugins": [
+    {
+      "name": "seo-article-writer",
+      "source": "./plugins/seo-article-writer",
+      "description": "Researches and writes one search-focused article for a business website, then checks every price, percentage and time span against the sources and the owner's facts."
+    }
+  ]
+}

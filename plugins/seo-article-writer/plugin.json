@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seo-article-writer",
+  "version": "1.0.0",
+  "description": "Researches and writes one search-focused article for a business website, then checks every price, percentage and time span against the sources and the owner's facts.",
+  "author": {
+    "name": "Soft Techniques",
+    "url": "https://softtechniques.com"
+  },
+  "homepage": "https://softtechniques.com/seo-writer",
+  "repository": "https://github.com/awaispasha7/seo-article-writer-skill",
+  "license": "Apache-2.0",
+  "keywords": [
+    "seo",
+    "blog",
+    "writing",
+    "fact-checking"
+  ]
+}
